@@ -1,0 +1,1 @@
+Welcome to the Integrated_Examation_Of_Ten_Subjects_WMU wiki!
